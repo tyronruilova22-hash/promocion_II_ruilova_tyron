@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_learning_curso_tree" model="ir.ui.view">
+        <field name="name">learning.curso.tree</field>
+        <field name="model">learning.curso</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="codigo"/>
+                <field name="name"/>
+                <field name="instructor_id"/>
+                <field name="precio"/>
+                <field name="total_lecciones"/>
+                <field name="estado"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_learning_curso_form" model="ir.ui.view">
+        <field name="name">learning.curso.form</field>
+        <field name="model">learning.curso</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <field name="estado" widget="statusbar" options="{'clickable': '1'}"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="codigo"/>
+                            <field name="instructor_id"/>
+                        </group>
+                        <group>
+                            <field name="precio"/>
+                            <field name="total_lecciones"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Descripción">
+                            <field name="descripcion"/>
+                        </page>
+                        <page string="Lecciones">
+                            <field name="leccion_ids">
+                                <list editable="bottom">
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="name"/>
+                                    <field name="duracion_horas"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_learning_curso" model="ir.actions.act_window">
+        <field name="name">Cursos</field>
+        <field name="res_model">learning.curso</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_learning_root" name="Learning" sequence="10"/>
+    <menuitem id="menu_learning_cursos" name="Cursos" parent="menu_learning_root" action="action_learning_curso" sequence="1"/>
+</odoo>
