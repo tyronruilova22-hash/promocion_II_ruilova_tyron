@@ -1,5 +1,4 @@
-# models/equipo.py
-from odoo import fields, models
+from odoo import models, fields
 
 class Equipo(models.Model):
     _name = 'equipo.prestamos.equipo'
@@ -18,3 +17,6 @@ class Equipo(models.Model):
         ('prestado', 'Prestado'),
         ('mantenimiento', 'En mantenimiento'),
     ], string='Estado', default='disponible')
+    
+    # Relación Many2many
+    etiqueta_ids = fields.Many2many('equipo.prestamos.etiqueta', string='Etiquetas')

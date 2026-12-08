@@ -1,3 +1,4 @@
 id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
 access_learning_curso,access_learning_curso,model_learning_curso,base.group_user,1,1,1,1
 access_learning_leccion,access_learning_leccion,model_learning_leccion,base.group_user,1,1,1,1
+access_learning_estudiante,access_learning_estudiante,model_learning_estudiante,base.group_user,1,1,1,1

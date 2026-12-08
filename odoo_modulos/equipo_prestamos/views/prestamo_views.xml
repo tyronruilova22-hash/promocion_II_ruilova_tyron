@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_equipo_prestamo_tree" model="ir.ui.view">
+        <field name="name">equipo.prestamos.prestamo.tree</field>
+        <field name="model">equipo.prestamos.prestamo</field>
+        <field name="arch" type="xml">
+            <list><field name="name"/><field name="equipo_id"/><field name="fecha_prestamo"/></list>
+        </field>
+    </record>
+    <record id="view_equipo_prestamo_form" model="ir.ui.view">
+        <field name="name">equipo.prestamos.prestamo.form</field>
+        <field name="model">equipo.prestamos.prestamo</field>
+        <field name="arch" type="xml">
+            <form><sheet><group><field name="name"/><field name="equipo_id"/><field name="fecha_prestamo"/></group></sheet></form>
+        </field>
+    </record>
+    <record id="action_equipo_prestamos" model="ir.actions.act_window">
+        <field name="name">Préstamos</field><field name="res_model">equipo.prestamos.prestamo</field><field name="view_mode">list,form</field>
+    </record>
+</odoo>
