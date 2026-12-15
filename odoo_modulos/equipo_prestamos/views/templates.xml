@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Menú Principal -->
+    <menuitem id="menu_equipo_prestamos_root" name="Préstamos de Equipos" sequence="20"/>
+    <menuitem id="menu_equipo_prestamos_equipos" name="Equipos" parent="menu_equipo_prestamos_root" action="action_equipo_prestamos_equipo" sequence="1"/>
+    <menuitem id="menu_equipo_marcas" name="Marcas" parent="menu_equipo_prestamos_root" action="action_equipo_marcas" sequence="2"/>
+    <menuitem id="menu_equipo_etiquetas" name="Etiquetas" parent="menu_equipo_prestamos_root" action="action_equipo_etiquetas" sequence="3"/>
+    <menuitem id="menu_equipo_prestamos" name="Préstamos" parent="menu_equipo_prestamos_root" action="action_equipo_prestamos" sequence="4"/>
+</odoo>

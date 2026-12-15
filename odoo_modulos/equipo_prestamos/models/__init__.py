@@ -1,2 +1,4 @@
-from . import equipo_copy
+from . import equipo
 from . import marca
+from . import etiqueta
+from . import prestamo

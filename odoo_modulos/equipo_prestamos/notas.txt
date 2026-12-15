@@ -1,1 +1,16 @@
+cd ~/odoo19-dev/custom-addons/equipo_prestamos
+
+cat > notas.txt << 'EOF'
+arrancar odoo
+python odoo/odoo-bin --config=odoo-dev.conf
+
+para actualizar el módulo
 python odoo/odoo-bin --config=odoo-dev.conf -u equipo_prestamos -d odoo19_dev --stop-after-init
+
+modo shell
+python odoo/odoo-bin shell --config=odoo-dev.conf -d odoo19_dev
+python odoo/odoo-bin shell --config=odoo-dev.conf -d odoo19_dev < /home/tyron_ruilova/odoo19-dev/custom-addons/equipo_prestamos/scripts/2_listar_equipos.py
+
+exec(open('/home/tyron_ruilova/odoo19-dev/custom-addons/equipo_prestamos/scripts/2_listar_equipos.py').read())
+EOF
+exec(open('/ruta/archivo.py').read())

@@ -1,13 +1,1 @@
-{
-    'name': 'Equipo Préstamos',
-    'version': '19.0.1.0.0',
-    'summary': 'Gestión de préstamos de equipos',
-    'depends': ['base'],
-    'data': [
-        'security/ir.model.access.csv',
-        'views/views.xml',
-        'demo/demo.xml',
-    ],
-    'installable': True,
-    'application': True,
-}
+{'name': 'Equipo Préstamos', 'version': '19.0.1.0.0', 'summary': 'Gestión de préstamos de equipos', 'author': 'Tyron Ruilova', 'depends': ['base'], 'data': ['security/ir.model.access.csv', 'views/equipo_views.xml', 'views/marca_views.xml', 'views/etiqueta_views.xml', 'views/prestamo_views.xml', 'views/templates.xml'], 'installable': True, 'application': True}
